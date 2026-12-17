@@ -6,14 +6,9 @@ variable "proxmox_node_name" {
   type        = string
 }
 
-variable "proxmox_datastore" {
+variable "proxmox_vm_datastore" {
   description = "The default datastore to use for VM disks."
   type        = string
-}
-
-variable "ubuntu2604_template_vm_id" {
-  description = "The VM ID of the Ubuntu 26.04 template VM to clone."
-  type        = number
 }
 
 variable "network_prefix" {
@@ -29,4 +24,9 @@ variable "network_mask" {
 variable "dns_servers" {
   description = "The DNS servers to use for the VMs."
   type        = list(string)
+}
+
+variable "talos_template_vm_id" {
+  description = "The VM ID of the Talos template VM."
+  type        = number
 }
