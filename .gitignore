@@ -4,3 +4,6 @@
 
 # Environment variables file
 .env
+
+# Terraform initialization script
+.init.sh

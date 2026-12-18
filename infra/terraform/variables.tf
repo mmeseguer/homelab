@@ -21,6 +21,11 @@ variable "network_mask" {
   type        = string
 }
 
+variable "network_gateway_ip_suffix" {
+  description = "The IP suffix to use for the gateway."
+  type        = string
+}
+
 variable "dns_servers" {
   description = "The DNS servers to use for the VMs."
   type        = list(string)

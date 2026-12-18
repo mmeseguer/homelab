@@ -27,4 +27,13 @@ resource "proxmox_virtual_environment_vm" "talos_nodes" {
     interface   = "scsi0"
     size        = each.value.disk_size_gb
   }
+
+  initialization {
+    ip_config {
+      ipv4 {
+        address = each.value.ip_address
+        gateway = "${var.network_prefix}.${var.network_gateway_ip_suffix}"
+      }
+    }
+  }
 }
